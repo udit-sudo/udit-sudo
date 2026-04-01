@@ -1,6 +1,6 @@
 # Hi, I'm Udit Singh 👋
 
-### Business Intelligence Analyst | Power BI | SQL | Data Visualization
+### Data Engineer | Power BI | SQL | Python | MS Excel |  Data Visualization
 
 I build dashboards, scorecards, and reporting analytics that help leadership teams make faster, data-driven decisions. Focused on translating raw data into clear business insights using Power BI, DAX, SQL, and Power Query.
 
@@ -18,6 +18,14 @@ I build dashboards, scorecards, and reporting analytics that help leadership tea
 ---
 
 ## 📊 Featured Projects
+
+### 🔷 [Claims Denial Analysis Dashboard — Healthcare RCM Analytics](https://github.com/udit-sudo/claims-denial-analysis)
+> Interactive KPI dashboard analyzing insurance claims to track denial rates, revenue impact, and appeal outcomes with dynamic filtering across payers and departments.
+
+**Tools:** Power BI Desktop · Python (Pandas, NumPy) · Microsoft Excel · DAX · Slicers · KPI Cards  
+**Business Impact:** Identified key denial drivers and revenue leakage, enabling data-driven insights to improve claim recovery and optimize revenue cycle performance.
+
+---
 
 ### 🔷 [Sales Performance Scorecard — Power BI](https://github.com/udit-sudo/sales-performance-scorecard)
 > Regional sales analytics dashboard with KPI tracking, DAX measures for revenue and profit, and Power Query ETL pipeline.
